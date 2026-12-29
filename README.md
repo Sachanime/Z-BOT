@@ -1,5 +1,5 @@
 # Z-BOT
-Une application Discord pour un serveur Discrord personnel
+Une application Discord pour un serveur Discord personnel
 
 [![Release](https://img.shields.io/github/package-json/v/Sachanime/Z-BOT)](https://github.com/Sachanime/Z-BOT)
 [![Node.js](https://img.shields.io/badge/Node.js-v23.0.0-%235FA04E?logo=Node.js)](https://nodejs.org/)
